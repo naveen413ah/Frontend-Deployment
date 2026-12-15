@@ -4,7 +4,6 @@ import App from './App.jsx';
 
 afterEach(() => {
   cleanup();
-  localStorage.clear();
 });
 
 describe('TaskFlow dashboard', () => {
